@@ -1,6 +1,9 @@
-> 🌐 **English** · [Türkçe](Extensions-and-SDK-tr) · [Wiki Home](Home)
+> 🌐 **English** · [Türkçe](Extensions-and-SDK-tr) · [Step-by-Step Guide](Plugin-Development-Guide) · [Complete API Reference](Plugin-API-Reference) · [Wiki Home](Home)
 
 # Plugin Development SDK
+
+> 🚀 **New to Vessel plugins?** Follow the **[Step-by-Step Plugin Development Guide](Plugin-Development-Guide)** ([Türkçe](Plugin-Development-Guide-tr) · [Español](Plugin-Development-Guide-es) · [Deutsch](Plugin-Development-Guide-de) · [Français](Plugin-Development-Guide-fr) · [Русский](Plugin-Development-Guide-ru) · [日本語](Plugin-Development-Guide-ja) · [中文](Plugin-Development-Guide-zh)).  
+> 📘 **Need every type, enum, hook, and `vessel.d.ts`?** Jump to the **[Complete Plugin API Reference](Plugin-API-Reference)** ([Türkçe](Plugin-API-Reference-tr)).
 
 Vessel plugins are written in **TypeScript** (`.ts`) or **JavaScript** (`.js` / `.mjs`) and executed inside isolated **QuickJS** sandboxes with **oxc** TypeScript compilation cached in SQLite. Plugins require **no Node.js runtime or build step** when loading a Dev Mode folder!
 
@@ -84,9 +87,27 @@ my-plugin/
 ```
 
 #### Allowed Values
-- `capabilities` (non-empty): `"vod"`, `"search"`, `"live_tv"`, `"subtitles"`, `"extractor"`
+- `capabilities` (non-empty): `"vod"`, `"search"`, `"live_tv"`, `"subtitles"`, `"extractor"`, `"stream"`, `"debrid"`
 - `contentTypes`: `"movie"`, `"series"`, `"anime"`, `"live"`
 - `settingsSchema[].type`: `"text"`, `"secret"`, `"toggle"`, `"select"`
+- `uiModules` *(optional, v0.5.0+)*: Declares custom **Declarative UI DSL** widgets, navbar popovers/pages, or details/player slots rendered natively on Desktop & Android without raw HTML/JS injection:
+  ```json
+  "uiModules": [
+    {
+      "id": "airing_schedule",
+      "title": "Airing Schedule",
+      "description": "Weekly simulcast calendar widget",
+      "surfaces": ["home_widget", "navbar_page", "navbar_popover"],
+      "defaultCols": 6,
+      "minCols": 4,
+      "maxCols": 12,
+      "permissions": {
+        "allowLibraryRead": false,
+        "allowProgressRead": false
+      }
+    }
+  ]
+  ```
 
 ---
 
@@ -284,6 +305,12 @@ Isolated per-plugin persistent SQLite KV store & user settings reader:
 - `await vessel.storage.remove(key)`
 - `await vessel.storage.getSetting(key)` *(reads `settingsSchema` values configured by the user)*
 
+### `vessel.archive`
+Native Rust archive extraction & character-set decoding (for ZIP/GZIP subtitle packages):
+- `vessel.archive.unzipEntries(bytes)` → `Array<{ name, bytes, text(encoding?) }>` (max `64` entries, `4 MiB`/entry, `16 MiB` total)
+- `vessel.archive.gunzip(bytes)` → `Uint8Array`
+- `vessel.archive.decodeText(bytes, encoding?)` → explicit encoding → BOM → strict UTF-8 → `windows-1254` fallback
+
 ### `vessel.unpack` & `vessel.evalWithEnv`
 - `vessel.unpack(packedJs)` — Unpacks Dean Edwards `eval(function(p,a,c,k,e,d){...})` obfuscated embed scripts cleanly in Rust.
 - `await vessel.evalWithEnv(script, { url?, userAgent?, cookies? })` — Evaluates isolated embed scripts inside a minimal ephemeral sandbox with fake location/UA/cookie environment.
@@ -295,7 +322,48 @@ Available automatically inside every plugin without extra imports:
 
 ---
 
-## 6. Testing in Dev Mode & Packing `.plugin.vessel`
+## 6. Declarative UI DSL (`renderModule` & `onModuleAction`, v0.5.0+)
+
+Plugins can export `renderModule(moduleId, context)` and `onModuleAction(moduleId, actionId, payload)` to provide sandboxed native widgets visible in the **Vessel Widget Store** on both Desktop (Vue 3) and Android / Android TV (Jetpack Compose).
+
+- **Security:** Plugins never emit HTML/CSS/DOM scripts or arbitrary HTTP `openUrl` actions. Every interaction dispatches a safe intent (`open_details`, `play_stream`, `open_search`, `navigate_module`, `run_plugin_action`, `refresh_module`, `show_toast`) capped at `MAX_DSL_DEPTH = 16` and `MAX_DSL_NODES = 500`.
+- **Supported Node Types (`type`):**
+  - **Layout:** `row`, `column`, `grid`, `card`, `tabs`, `accordion`, `split_pane`, `scroll_row`, `spacer`
+  - **Media & Schedule:** `media_card_row`, `hero_banner`, `episode_row`, `live_channel_chip`, `timeline`, `calendar_grid`, `countdown`
+  - **Data & Status:** `stat_tile`, `progress_bar`, `sparkline`, `key_value_table`, `badge`, `live_dot`, `markdown_text`, `poster_thumb`
+  - **Interactive Controls:** `button`, `button_group`, `search_box`, `filter_chips`, `select`, `toggle`, `slider`
+
+```ts
+export async function renderModule(moduleId: string, _context: Record<string, unknown>) {
+  return {
+    schemaVersion: 1,
+    title: "Quick Highlights",
+    root: {
+      type: "card",
+      title: "Tonight's Drops",
+      child: {
+        type: "timeline",
+        entries: [
+          {
+            timeLabel: "21:30",
+            title: "Episode 12 Airing",
+            live: true,
+            action: { kind: "open_details", nativeId: "show-123" }
+          }
+        ]
+      }
+    }
+  };
+}
+
+export async function onModuleAction(moduleId: string, actionId: string, payload: unknown) {
+  return renderModule(moduleId, { lastAction: actionId, payload });
+}
+```
+
+---
+
+## 7. Testing in Dev Mode & Packing `.plugin.vessel`
 
 1. Put `manifest.json` + `index.ts` in a folder (e.g. `~/Plugins/anthology`).
 2. Open Vessel → **Extensions → Inspect Source**, paste `/Users/you/Plugins/anthology`, and install!

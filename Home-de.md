@@ -14,7 +14,7 @@
 
 ---
 
-## Hauptfunktionen (`v0.1.44`)
+## Hauptfunktionen (`v0.1.46`)
 
 - **Vollbild-Player (`/watch`):** HLS (`hls.js`), MPEG-TS (`mpegts.js`), MP4/WebM und nahtlose Übergabe an externes **`mpv`** per JSON-IPC; Auswahl von **Audiospuren**, **Untertiteln** (`.srt/.vtt/.ass/.ssa`) inkl. Sync (`-500ms / +500ms`), Live-Vorschau im Einstellungsmenü, direkter **Zurück zu Details**-Button und automatisches **Intro / Rückblick / Abspann / Vorschau überspringen** (`Plugin > TheIntroDB > IntroDB > AniSkip`).
 - **Intelligentes „Weiterschauen“:** Springt bei Serien automatisch zur nächsten Episode, blendet abgeschlossene Filme/Serienfinale aus, bietet Kontextmenü (Rechtsklick / langes Drücken) und einen manuellen Editor mit schreibgeschützter Episodendauer.
@@ -49,4 +49,4 @@
 
 ## Ausführliche Dokumentation (Englisch / Hauptdokumentation)
 
-- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)
+- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [Schritt-für-Schritt Plugin-Anleitung](Plugin-Development-Guide-de) · [Plugin API Reference](Plugin-API-Reference) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)

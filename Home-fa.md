@@ -14,7 +14,7 @@
 
 ---
 
-## قابلیت‌های اصلی (`v0.1.44`)
+## قابلیت‌های اصلی (`v0.1.46`)
 
 - **پخش‌کننده تمام‌صفحه (`/watch`):** پشتیبانی از HLS (`hls.js`)، MPEG-TS (`mpegts.js`)، MP4/WebM و ارسال به **`mpv`** خارجی با JSON IPC؛ تغییر **تراک صوتی**، **زیرنویس** (`.srt/.vtt/.ass/.ssa`) با همگام‌سازی (`-500ms / +500ms`) و پیش‌نمایش زنده، دکمه **رفتن به جزئیات** و رد خودکار **تیتراژ / خلاصه / پایان‌بندی** (`Plugin > TheIntroDB > IntroDB > AniSkip`).
 - **ادامه تماشای هوشمند:** انتقال خودکار به قسمت بعدی پس از پایان قسمت، پنهان‌سازی فیلم‌ها و قسمت‌های پایانی، منوی کلیک راست / لمس طولانی و ویرایشگر دستی.
@@ -47,4 +47,4 @@
 
 ## مستندات کامل فنی (انگلیسی)
 
-- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)
+- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [Step-by-Step Plugin Guide](Plugin-Development-Guide) · [Plugin API Reference](Plugin-API-Reference) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)

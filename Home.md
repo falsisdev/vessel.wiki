@@ -30,13 +30,17 @@ Unlike cloud-reliant streaming hubs or closed-source scrapers, Vessel executes *
 | **[Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG)** | M3U+ & Xtream Codes, XMLTV Now/Next EPG, SQLite FTS5 search, Favorites, Custom User-Agent, Live TV Plugins |
 | **[Metadata & Episode Sync](Metadata-and-Episode-Sync)** | AniList, Cinemeta, AniZip, optional TMDB, Privacy Opt-Out, Fix Match, `(season, episode) ↔ absolute_episode` alignment |
 | **[Extensions & Repositories](Extensions-and-Repositories)** | `gh:`, `gl:`, shortcodes, `vessel://install`, Dev Mode, Trust Badges, Nuvio scraper compatibility, Domain permissions |
-| **[Plugin Development SDK](Plugin-Development-SDK)** | Writing TypeScript plugins, `manifest.json`, `repo.json`, `vessel.*` APIs (`http`, `html`, `crypto`, `storage`, `unpack`), Nuvio shims |
+| **[Plugin Development SDK](Plugin-Development-SDK)** | Sandbox security model, overview, and compatibility shims |
+| **[Step-by-Step Plugin Guide](Plugin-Development-Guide)** | End-to-end tutorial from empty folder to Dev Mode testing & `repo.json` publishing ([TR](Plugin-Development-Guide-tr) · [ES](Plugin-Development-Guide-es) · [DE](Plugin-Development-Guide-de) · [FR](Plugin-Development-Guide-fr) · [RU](Plugin-Development-Guide-ru) · [JA](Plugin-Development-Guide-ja) · [ZH](Plugin-Development-Guide-zh)) |
+| **[Complete Plugin API Reference](Plugin-API-Reference)** | Full `manifest.json` spec, every enum & lifecycle hook, `vessel.*` (`http`, `html`, `crypto`, `storage`, `archive`, `unpack`), UI DSL, and copy-paste `vessel.d.ts` ([TR](Plugin-API-Reference-tr)) |
 | **[Architecture & Crates](Architecture-and-Crates)** | All 10 Rust workspace crates, Mermaid dataflow diagram, SQLite actor, Proxy HMAC signing, `[Vessel<Variant>Error]` taxonomy |
 | **[Themes, i18n & Privacy](Themes-Localization-and-Privacy)** | 5 built-in themes, `.theme.vessel` tokens, Modular Nav layouts, Custom CSS, 12 Languages, Privacy switches |
+| **[Vessel Studio, Widgets & Tabs](Studio-Customization-and-Widgets)** | 12-col Bento grids, Widget Store, 5 Workspace Profiles, Live Theme Studio, Browser Tabs + 4-Pane Split View, Automations, and LAN PIN TV Sync |
+| **[OAuth, Cloud Sync & Trackers](OAuth-Sync-and-Trackers-Setup)** | Google Drive `appDataFolder`, Loopback/App Link Redirect URIs, Trakt, AniList, Simkl, MyAnimeList & Kitsu setup guides |
 
 ---
 
-## Feature Matrix (`v0.1.44`)
+## Feature Matrix (`v0.5.0`)
 
 | Area | Implemented Capabilities |
 | :--- | :--- |
@@ -55,9 +59,18 @@ Unlike cloud-reliant streaming hubs or closed-source scrapers, Vessel executes *
 
 - **Milestone 6.1 — Production Ecosystem & Desktop v1.0:** Real-world community plugins, Windows `OsKeyringSecretStore`, optional embedded `MpvEmbeddedBackend`, stable signed `.dmg` / `.msi` / `.exe` releases.
 - **Milestone 6.2 — Android & Android TV (`UniFFI`):** Shared Rust `vessel-engine` via `crates/vessel-ffi` powering Kotlin Jetpack Compose + Compose for TV (`mpvkit` / `Media3 ExoPlayer`).
-- **Milestone 6.1–6.2 (Current `v0.1.44`):** Cross-platform **Desktop (Tauri v2 + Vue 3)** & **Android (`apps/android` Kotlin Jetpack Compose + Media3 ExoPlayer via `vessel-ffi`)**, universal third-party Nuvio/Stremio/ESM/TS runtime compatibility, 6-provider Fix Match title search, cross-source stream linking, Live TV customization & favorites, and true edge-to-edge Android Floating Bottom Navbar.
+- **Milestone 6.1–6.2 (Current `v0.1.46`):** Cross-platform **Desktop (Tauri v2 + Vue 3)** & **Android (`apps/android` Kotlin Jetpack Compose + Media3 ExoPlayer via `vessel-ffi`)**, universal third-party Nuvio/Stremio/ESM/TS runtime compatibility, 6-provider Fix Match title search, cross-source stream linking, Live TV customization & favorites, and true edge-to-edge Android Floating Bottom Navbar.
 - **Milestone 6.3+ — Roadmap:**
   1. Unified OAuth (Loopback / Deep Link / TV Device Code) + `OsKeyringSecretStore` token security.
   2. SQLite deletion tombstones + Google Drive sync ↔ **Simkl / Trakt / AniList / MAL / Kitsu** library/scrobble sync + external subtitle providers (**OpenSubtitles / SubDL**).
   3. Memory/cache optimizations, **Android TV (`Compose for TV`)**, and optional Android `mpvkit` (`libass`) / Desktop embedded `libmpv` HUD.
   4. **iOS & iPadOS** (`SwiftUI` + `vessel-ffi` + `MPVKit`), Torrent/Debrid/Magnet, and optional Desktop `ffmpeg -c copy` `.mp4` export.
+
+---
+
+## What's New in v0.6.5
+- **Built-in `Titles Container`:** Key-free Cinemeta (IMDb) catalog & metadata provider with episode air dates and optional TMDB localization.
+- **Shortcode Plugin Store & Plugin Detail Pages:** Dedicated plugin detail views (replacing accordions) and a Shortcode Store enforcing 1 shortcode → 1 target uniqueness while supporting multiple shortcodes per plugin/repository.
+- **Dual Subtitles & Live TV Player Actions:** Simultaneous primary + secondary subtitles (Top / Bottom-Stacked) and Live TV **Go Live** + **Reload Stream** buttons across Desktop and Android.
+- **Seamless Desktop Mini-Player & Audio-Only Strip:** Zero-reload transition between Fullscreen, draggable Mini Preview, and working Audio-Only control strip; fixed tab drag text selection and Live TV empty favorites box.
+- **Focused Studio & Android TV Stability:** Removed Workspace Profiles across all platforms, scoped Desktop Studio to Home/Library/Search, removed Android Studio (moving Top Bar, Theme, and TV settings directly into Settings with live UI Preview Skeletons), fixed all Android TV D-Pad Left/Right sliders, and tightened RAM/Coil/ExoPlayer/QuickJS pool limits for low-RAM Android TV devices.

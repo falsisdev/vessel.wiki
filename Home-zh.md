@@ -14,7 +14,7 @@
 
 ---
 
-## 核心功能 (`v0.1.44`)
+## 核心功能 (`v0.1.46`)
 
 - **全屏播放器 (`/watch`)：** 支持 HLS (`hls.js`)、MPEG-TS (`mpegts.js`)、MP4/WebM 及通过 JSON IPC 调用外部 **`mpv`**；支持**多音轨切换**、**外挂/内封字幕**（`.srt/.vtt/.ass/.ssa`、`-500ms / +500ms` 微调及实时样式预览）、**返回详情页**按钮，以及自动跳过 **片头 / 回顾 / 片尾 / 预告**（`Plugin > TheIntroDB > IntroDB > AniSkip`）。
 - **智能“继续观看”：** 播完一集后自动切换至下一集，自动隐藏已看完的电影与完结季；支持右键／长按菜单与手动进度编辑器（总时长自动读取当前集真实时长）。
@@ -49,4 +49,4 @@
 
 ## 完整英文技术文档
 
-- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)
+- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [插件开发分步指南](Plugin-Development-Guide-zh) · [Plugin API Reference](Plugin-API-Reference) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)

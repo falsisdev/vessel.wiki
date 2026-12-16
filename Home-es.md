@@ -14,7 +14,7 @@
 
 ---
 
-## Características Principales (`v0.1.44`)
+## Características Principales (`v0.1.46`)
 
 - **Reproductor `/watch` estilo CloudStream:** Soporte nativo para HLS (`hls.js`), MPEG-TS (`mpegts.js`), MP4/WebM y envío externo a **`mpv`** vía JSON IPC; cambio de pista de **Audio**, **Subtítulos** (`.srt/.vtt/.ass/.ssa`) con sincronización (`-500ms / +500ms`), estilo personalizable con vista previa, botón directo **Ir a Detalles** y salto automático de **Intro / Resumen / Créditos / Avance** (`Plugin > TheIntroDB > IntroDB > AniSkip`).
 - **Seguir Viendo Inteligente:** Avanza automáticamente al siguiente episodio tras terminar uno, oculta películas/finales completados, incluye menú contextual (clic derecho / pulsación larga) y un editor manual con duración real de episodios.
@@ -49,4 +49,4 @@
 
 ## Documentación Detallada (Inglés / Principal)
 
-- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)
+- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [Guía Paso a Paso de Plugins](Plugin-Development-Guide-es) · [Plugin API Reference](Plugin-API-Reference) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)

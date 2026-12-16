@@ -14,7 +14,7 @@
 
 ---
 
-## الميزات الرئيسية (`v0.1.44`)
+## الميزات الرئيسية (`v0.1.46`)
 
 - **مشغّل ملء الشاشة (`/watch`):** دعم HLS (`hls.js`) و MPEG-TS (`mpegts.js`) و MP4/WebM والتمرير إلى مشغّل **`mpv`** الخارجي عبر JSON IPC؛ تبديل **المسارات الصوتية**، و**الترجمة** (`.srt/.vtt/.ass/.ssa`) مع مزامنة (`-500ms / +500ms`) ومعاينة فورية، وزر **الانتقال للتفاصيل**، وتخطي تلقائي للمقدمة والملخص والاعتمادات (`Plugin > TheIntroDB > IntroDB > AniSkip`).
 - **متابعة المشاهدة الذكية:** انتقال تلقائي للحلقة التالية عند إتمام الحلقة، إخفاء الأفلام والنهايات المكتملة، قائمة سياق بالزر الأيمن أو الضغط المطول، ومحرر يدوي.
@@ -47,4 +47,4 @@
 
 ## الوثائق التفصيلية الكاملة (بالإنجليزية)
 
-- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)
+- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [Step-by-Step Plugin Guide](Plugin-Development-Guide) · [Plugin API Reference](Plugin-API-Reference) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)

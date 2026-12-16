@@ -14,7 +14,7 @@
 
 ---
 
-## Ключевые возможности (`v0.1.44`)
+## Ключевые возможности (`v0.1.46`)
 
 - **Полноэкранный плеер (`/watch`):** Поддержка HLS (`hls.js`), MPEG-TS (`mpegts.js`), MP4/WebM и передача во внешний **`mpv`** по JSON IPC; переключение **аудиодорожек**, **субтитры** (`.srt/.vtt/.ass/.ssa`) с синхронизацией (`-500 мс / +500 мс`) и предпросмотром, переход обратно на **страницу контента** и пропуск **интро / рекапа / титров / превью** (`Plugin > TheIntroDB > IntroDB > AniSkip`).
 - **Умный раздел «Продолжить просмотр»:** Автоматически переключается на следующую серию после завершения текущей, скрывает завершённые фильмы и финалы сериалов, имеет контекстное меню (ПКМ / долгое нажатие) и ручной редактор.
@@ -47,4 +47,4 @@
 
 ## Подробная документация (на английском языке)
 
-- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)
+- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [Пошаговое руководство по плагинам](Plugin-Development-Guide-ru) · [Plugin API Reference](Plugin-API-Reference) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)

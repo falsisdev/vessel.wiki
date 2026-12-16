@@ -14,7 +14,7 @@
 
 ---
 
-## Fonctionnalités Principales (`v0.1.44`)
+## Fonctionnalités Principales (`v0.1.46`)
 
 - **Lecteur Plein Écran (`/watch`) :** Lecture HLS (`hls.js`), MPEG-TS (`mpegts.js`), MP4/WebM et transfert vers **`mpv`** via JSON IPC ; sélecteur de **Pistes Audio**, **Sous-titres** (`.srt/.vtt/.ass/.ssa`) avec synchronisation (`-500 ms / +500 ms`), aperçu en direct, bouton **Aller aux Détails** et saut automatique **Intro / Récap / Générique / Aperçu** (`Plugin > TheIntroDB > IntroDB > AniSkip`).
 - **Reprendre la Lecture Intelligent :** Passe automatiquement à l'épisode suivant après un épisode terminé, masque les films/fins de série achevés, propose un menu contextuel (clic droit / appui long) et un éditeur manuel.
@@ -49,4 +49,4 @@
 
 ## Documentation Complète (Anglais / Référence Principale)
 
-- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)
+- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [Guide de Développement de Plugins](Plugin-Development-Guide-fr) · [Plugin API Reference](Plugin-API-Reference) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)

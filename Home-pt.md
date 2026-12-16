@@ -14,7 +14,7 @@ O **Vessel** é um centro de mídia e streaming **local-first**, multiplataforma
 
 ---
 
-## Recursos Principais (`v0.1.44`)
+## Recursos Principais (`v0.1.46`)
 
 - **Player em Tela Cheia (`/watch`):** Suporte para HLS (`hls.js`), MPEG-TS (`mpegts.js`), MP4/WebM e envio para **`mpv`** externo via JSON IPC; troca de **Faixas de Áudio**, **Legendas** (`.srt/.vtt/.ass/.ssa`) com sincronia (`-500ms / +500ms`) e pré-visualização, botão direto **Ir para Detalhes** e pulo automático de **Intro / Resumo / Créditos / Prévia** (`Plugin > TheIntroDB > IntroDB > AniSkip`).
 - **Continuar Assistindo Inteligente:** Avança automaticamente para o próximo episódio após concluir o atual, oculta filmes/finais finalizados, oferece menu de contexto (botão direito / toque longo) e editor manual.
@@ -47,4 +47,4 @@ O **Vessel** é um centro de mídia e streaming **local-first**, multiplataforma
 
 ## Documentação Completa (Inglês / Referência Principal)
 
-- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)
+- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [Step-by-Step Plugin Guide](Plugin-Development-Guide) · [Plugin API Reference](Plugin-API-Reference) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)

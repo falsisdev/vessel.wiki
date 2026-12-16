@@ -14,7 +14,7 @@
 
 ---
 
-## 主な機能 (`v0.1.44`)
+## 主な機能 (`v0.1.46`)
 
 - **CloudStream 風フルスクリーンプレイヤー (`/watch`):** HLS (`hls.js`)・MPEG-TS (`mpegts.js`)・MP4/WebM 再生および JSON IPC 経由の外部 **`mpv`** 連携。**音声トラック切替**、**字幕**（`.srt/.vtt/.ass/.ssa` + `-500ms / +500ms` 同期・リアルタイムプレビュー）、**詳細ページへ移動**ボタン、**イントロ / あらすじ / エンディング / 予告スキップ**（`Plugin > TheIntroDB > IntroDB > AniSkip`）に対応。
 - **スマート「視聴を続ける」:** エピソード完了時に自動で次話へ進行し、視聴済み映画や最終話を非表示にします。右クリック／長押しメニューや、話数と視聴位置を手動変更できるエディターも搭載。
@@ -49,4 +49,4 @@
 
 ## 詳細ドキュメント（英語・メイン）
 
-- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)
+- [Installation & Setup](Installation-and-Setup) · [Desktop App User Guide](Desktop-App-User-Guide) · [Player & Skip Segments](Player-Controls-and-Skip-Segments) · [Offline Downloads & Queue](Offline-Downloads-and-Queue) · [Live TV, IPTV & EPG](Live-TV-IPTV-and-EPG) · [Metadata & Episode Sync](Metadata-and-Episode-Sync) · [Extensions & Repositories](Extensions-and-Repositories) · [Plugin Development SDK](Plugin-Development-SDK) · [プラグイン開発ガイド](Plugin-Development-Guide-ja) · [Plugin API Reference](Plugin-API-Reference) · [Architecture & Crates](Architecture-and-Crates) · [Themes, i18n & Privacy](Themes-Localization-and-Privacy)
